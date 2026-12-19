@@ -6,6 +6,9 @@ sites:
   - name: 千顷暝隅
     url: https://senchin.dpdns.org
     icon: https://senchin.dpdns.org/media/favicon.webp
+  - name: NPM（当前位置：Unpkg）
+    url: https://npm.senchin.dpdns.org
+    icon: https://senchin.dpdns.org/media/npm.svg
   - name: Artalk
     url: https://artalk.senchin.dpdns.org
     icon: https://senchin.dpdns.org/media/artalk.webp
